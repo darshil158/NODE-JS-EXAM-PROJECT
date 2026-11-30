@@ -9,12 +9,12 @@ Run:- "npm i"
 
 ### 3. Create the `.env` File
 Create a .env file in the jwt-lab/ and add the following variables:=
-
+```
 PORT=5000
 MONGO_URI=mongodb+srv://userid:password@cluster0.hwkxlio.mongodb.net/
 JWT_SECRET=my_super_secret_key_51
 JWT_SECRET=your_super_secret_exam_key_123
-
+```
 
 ### 4. Start MongoDB
 
