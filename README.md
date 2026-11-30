@@ -1,5 +1,16 @@
 # NODE JS PRACTICAL EXAM
 
+```text
+jwt-lab/
+├── models/
+│   └── User.js
+├── middleware/
+│   └── auth.js
+├── .env
+├── server.js
+├── package.json
+└── README.md
+```
 ## Building a simple JWT-based Login + Profile REST API using :-
 
 1. Node.js
