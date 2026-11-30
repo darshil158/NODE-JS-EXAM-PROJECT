@@ -1,1 +1,9 @@
-# NODE-JS-EXAM-PROJECT
+<img width="1917" height="908" alt="Screenshot 2026-11-30 173120" src="https://github.com/user-attachments/assets/9fffb54e-1aad-4f8b-8bcf-6742b62954fb" />
+<img width="1915" height="707" alt="Screenshot 2026-11-30 173139" src="https://github.com/user-attachments/assets/9fc631cc-e216-490b-b3ca-9a2bcfa53957" />
+<img width="1917" height="597" alt="Screenshot 2026-11-30 173152" src="https://github.com/user-attachments/assets/3d4849f5-b523-431e-bec6-1bb969f881c9" />
+<img width="1916" height="990" alt="Screenshot 2026-11-30 171941" src="https://github.com/user-attachments/assets/06b452cf-c9f6-4f2a-84a4-ded9b7305de9" />
+<img width="1917" height="975" alt="Screenshot 2026-11-30 171956" src="https://github.com/user-attachments/assets/a6f81040-090e-4ddd-aed2-219524a6a8a0" />
+<img width="1917" height="980" alt="Screenshot 2026-11-30 172004" src="https://github.com/user-attachments/assets/103ed694-0096-44d3-93f7-cd5f7976343b" />
+<img width="1917" height="935" alt="Screenshot 2026-11-30 172032" src="https://github.com/user-attachments/assets/278767a3-cd98-4c20-bd39-bc31b5c6916d" />
+<img width="1917" height="960" alt="Screenshot 2026-11-30 172045" src="https://github.com/user-attachments/assets/e71c1148-a306-4197-95f8-f4b2a784d85a" />
+<img width="1917" height="903" alt="Screenshot 2026-11-30 172848" src="https://github.com/user-attachments/assets/0e3503b4-b283-4380-bf0c-e5091b5324c8" />
