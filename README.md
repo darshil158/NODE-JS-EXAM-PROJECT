@@ -26,10 +26,11 @@ Start the Express server:-
 npm start
 ```
 
-You should see:=
+You should see:-
+```
 Server started on port 5000
 MongoDB connected
-
+```
 
 ## Building a simple JWT-based Login + Profile REST API using :-
 
