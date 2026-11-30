@@ -1,49 +1,32 @@
-# NODE JS PRACTICAL EXAM
+# JWT Login + Profile REST API (`jwt-lab`)
 
 ## Step-by-Step Setup & Installation
 
 ### 1. Clone the Repository from GitHub
-Open your terminal and run:
-```bash
-git clone <your-github-repo-url>
-cd jwt-lab
-```
-*(If the `jwt-lab` folder is inside a parent repository, navigate into it with `cd <repo-name>/jwt-lab`.)*
 
 ### 2. Install Dependencies
 Run:
-```bash
 npm i
-```
-This installs `express`, `mongoose`, `bcryptjs`, `jsonwebtoken`, and `dotenv`.
 
 ### 3. Create the `.env` File
-Create a `.env` file in the root of `jwt-lab/` and add the following variables:
-```env
+Create a .env file in the jwt-lab/ and add the following variables:-
+
 PORT=5000
-MONGO_URI=mongodb://127.0.0.1:27017/jwt_lab_db
+MONGO_URI=mongodb+srv://userid:password@cluster0.hwkxlio.mongodb.net/
+JWT_SECRET=my_super_secret_key_51
 JWT_SECRET=your_super_secret_exam_key_123
-```
-> **Note:** Never commit `.env` to GitHub. If you use MongoDB Atlas instead of local MongoDB, replace `MONGO_URI` with your Atlas connection string.
+
 
 ### 4. Start MongoDB
-Make sure MongoDB is running locally on port `27017` (on Windows PowerShell as Administrator):
-```powershell
-net start MongoDB
-```
 
 ### 5. Run the Server
 Start the Express server:
-```bash
 npm start
-```
-*(Or run `node server.js`)*
 
 You should see:
-```text
 Server started on port 5000
 MongoDB connected
-```
+
 
 ## Building a simple JWT-based Login + Profile REST API using :-
 
