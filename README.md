@@ -8,8 +8,7 @@ jwt-lab/
 │   └── auth.js
 ├── .env
 ├── server.js
-├── package.json
-└── README.md
+└── package.json
 ```
 ## Building a simple JWT-based Login + Profile REST API using :-
 
